@@ -13,8 +13,8 @@ Therefore, our roadmap for the year is as follows:
 
 * Split out encapsulated sections of our app into a modern codebase
   * User Management
-** Mail
-** Forums
+  * Mail
+  * Forums
 * Completely move over to NBA.COM as a stat provider.  
-** This is actually well underway, and we've already recreated all the stats from the last two years using this strategy.
-** Furthermore, we have a much better system in place for soliciting contributions from _you_ to help us keep this ball rolling.
+  * This is actually well underway, and we've already recreated all the stats from the last two years using this strategy.
+  * Furthermore, we have a much better system in place for soliciting contributions from _you_ to help us keep this ball rolling.
