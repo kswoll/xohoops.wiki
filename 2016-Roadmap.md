@@ -15,6 +15,8 @@ Therefore, our roadmap for the year is as follows:
   * User Management
   * Mail
   * Forums
+  * Eventually, we hope to have our entire backend completely rewritten such that our existing codebase is strictly front-end.
+    * This means the existing UI will largely appear as it does today.  So don't expect too much by way of visual improvements in the near-term.  Long-term, however, this will give us the infrastructure to improve the product more quickly both because we can start using more modern technologies and the overall complexity of the system will be intrinsically reduced.  (more encapsulation leads to less spaghetti logic)
 * Completely move over to NBA.COM as a stat provider.  
   * This is actually well underway, and we've already recreated all the stats from the last two years using this strategy.
   * Furthermore, we have a much better system in place for soliciting contributions from _you_ to help us keep this ball rolling.
